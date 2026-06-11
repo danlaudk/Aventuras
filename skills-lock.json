@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "macos-automation": {
+      "source": "alphaonedev/openclaw-graph",
+      "sourceType": "github",
+      "skillPath": "skills/macos/macos-automation/SKILL.md",
+      "computedHash": "c8838841073974627fff9d000bcd8794e5bf023d2b31fe4120ed45180d136cf3"
+    }
+  }
+}
